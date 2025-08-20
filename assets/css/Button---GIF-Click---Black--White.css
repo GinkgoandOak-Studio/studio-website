@@ -1,0 +1,12 @@
+#button1 {
+  margin-top: 30px;
+  background-color: black;
+  border-color: #ffffff;
+}
+
+#button1:hover {
+  background-color: white;
+  color: rgb(255,255,255);
+  border-color: white;
+}
+
